@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.app {
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.movies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  width: 150px;
+  background: #222;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+}
+
+.theatre {
+  background: #222;
+  margin: 10px;
+  padding: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+}
+
+.screen {
+  background: #444;
+  margin: 20px;
+  padding: 10px;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  gap: 5px;
+  justify-content: center;
+}
+
+.seat { background: gray; }
+.selected { background: green; }
+.booked { background: red; }
+
+.ticket {
+  background: #222;
+  padding: 20px;
+}
+
+.payment-box {
+  background: #222;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+}
+
+.payment-box input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
